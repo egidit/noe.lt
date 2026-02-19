@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 — noe.lt</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;900&display=swap');
+
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            background: #0c0c0c;
+            color: #f5f5f0;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* ── Nav ── */
+        nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 1.8rem 3rem;
+        }
+
+        .logo {
+            font-size: 1.3rem;
+            font-weight: 900;
+            letter-spacing: -0.04em;
+            color: #f5f5f0;
+            text-decoration: none;
+        }
+
+        .logo:hover {
+            opacity: 0.7;
+        }
+
+        /* ── Main ── */
+        main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .error-code {
+            font-size: clamp(6rem, 18vw, 14rem);
+            font-weight: 900;
+            letter-spacing: -0.06em;
+            line-height: 0.9;
+            color: #f5f5f0;
+            margin-bottom: 2rem;
+            animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .divider {
+            width: 50px;
+            height: 1px;
+            background: #333;
+            margin-bottom: 2rem;
+            animation: fadeIn 0.8s 0.15s both;
+        }
+
+        .message {
+            font-size: clamp(0.85rem, 1.2vw, 1rem);
+            font-weight: 300;
+            color: #666;
+            max-width: 300px;
+            line-height: 1.7;
+            margin-bottom: 3rem;
+            animation: fadeIn 0.8s 0.25s both;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            font-size: 0.65rem;
+            text-transform: uppercase;
+            letter-spacing: 0.3em;
+            color: #f5f5f0;
+            text-decoration: none;
+            padding: 1rem 2.2rem;
+            border: 1px solid #333;
+            transition: all 0.3s;
+            animation: fadeIn 0.8s 0.35s both;
+        }
+
+        .back-link:hover {
+            background: #f5f5f0;
+            color: #0c0c0c;
+            border-color: #f5f5f0;
+        }
+
+        .back-link svg {
+            width: 14px;
+            height: 14px;
+            transition: transform 0.2s;
+        }
+
+        .back-link:hover svg {
+            transform: translateX(-4px);
+        }
+
+        /* ── Footer ── */
+        footer {
+            border-top: 1px solid #1a1a1a;
+            padding: 2rem 3rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .footer-left {
+            font-size: 0.6rem;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            color: #333;
+        }
+
+        .footer-right {
+            font-size: 0.6rem;
+            letter-spacing: 0.15em;
+            color: #333;
+        }
+
+        @media (max-width: 640px) {
+            nav {
+                padding: 1.4rem 1.5rem;
+            }
+
+            footer {
+                padding: 1.5rem;
+                flex-direction: column;
+                gap: 0.8rem;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="/" class="logo">noe.lt</a>
+    </nav>
+
+    <main>
+        <div class="error-code">404</div>
+        <div class="divider"></div>
+        <p class="message">The page you're looking for doesn't exist or has been moved.</p>
+        <a href="/" class="back-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="19" y1="12" x2="5" y2="12"></line>
+                <polyline points="12 19 5 12 12 5"></polyline>
+            </svg>
+            Back Home
+        </a>
+    </main>
+
+    <footer>
+        <div class="footer-left">&copy; 2026 noe.lt</div>
+        <div class="footer-right">All rights reserved</div>
+    </footer>
+
+</body>
+</html>
